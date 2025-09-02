@@ -11,6 +11,9 @@ import cookieParser from "cookie-parser";
 // =======================
 import conn from './config/dbConfig.js'; // MongoDB connection function
 import contactRoutes from './routes/contactRoutes.js'; // Contact routes
+import appointmentRoutes from './routes/appointmentRoutes.js'; // Appointment routes
+import feedbackRoutes from './routes/feedbackRoutes.js'; // Feedback routes
+import contentRoutes from './routes/contentRoutes.js'; // Content routes
 
 // =======================
 // Middleware Setup
@@ -44,6 +47,9 @@ app.get('/', (req, res) => {
 
 // API Routes
 app.use('/api/contact', contactRoutes);
+app.use('/api/appointments', appointmentRoutes);
+app.use('/api/feedback', feedbackRoutes);
+app.use('/api/content', contentRoutes);
 
 
 // =======================
